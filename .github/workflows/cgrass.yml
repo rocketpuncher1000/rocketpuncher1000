@@ -1,4 +1,4 @@
-name: Generate contribution grass
+name: Generate space contribution map
 
 on:
   push:
@@ -19,20 +19,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate contribution grass
-        uses: nrysk/cgrass@v1.0.0
-        with:
-          github_username: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          output_path: output/output.png
-          command: theme
-          argument: github
+      - name: Draw banner and star map
+        run: |
+          python3 scripts/space.py banner output/banner.svg
+          python3 scripts/space.py contrib output/space.svg
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish contribution grass
+      - name: Publish artwork
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: output
-          commit_message: Generate contribution grass
+          commit_message: Redraw profile artwork
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
