@@ -79,7 +79,7 @@ def overview():
     body = [
         text(24, 38, "I map how people actually work, turn what I learn into product", 20, TEXT, extra=BOLD),
         text(24, 64, "requirements, and test what gets built.", 20, TEXT, extra=BOLD),
-        text(24, 94, "System Analyst · Full Stack Developer at AdaptiveHub · Cagayan de Oro, PH", 15, ACCENT),
+        text(24, 94, "System Analyst · Currently a Full Stack Developer · Cagayan de Oro, PH", 15, ACCENT),
         '<line x1="70" y1="134" x2="380" y2="134" stroke="#1f3a63" stroke-width="3" stroke-dasharray="6 6"/>',
         '<style>.go{animation:go 6s linear infinite}@keyframes go{to{transform:translateX(310px)}}</style>',
         f'<g class="go">{rect(65, 129, 10, 10, PALE)}</g>',
@@ -90,7 +90,7 @@ def overview():
     for i, (name, title) in enumerate(AREAS):
         y = 16 + i * 48
         body += [panel(626, y, 190, 40), icon(640, y + 8, name, 3), text(676, y + 26, title, 15, TEXT, extra=BOLD)]
-    label = "I map how people actually work, turn what I learn into product requirements, and test what gets built. System Analyst, Full Stack Developer at AdaptiveHub, Cagayan de Oro, Philippines. Focus: EdTech, internal tools, AI and automation."
+    label = "I map how people actually work, turn what I learn into product requirements, and test what gets built. System Analyst, currently a Full Stack Developer, Cagayan de Oro, Philippines. Focus: EdTech, internal tools, AI and automation."
     return svg(840, 166, label, "".join(body))
 
 

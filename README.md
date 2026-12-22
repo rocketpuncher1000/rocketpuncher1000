@@ -9,7 +9,7 @@
   <a href="mailto:mosqueda.christinereisa04@gmail.com"><img src="https://img.shields.io/badge/Email-0b1627?style=flat-square&logo=gmail&logoColor=60A5FA" alt="Email" /></a>
 </p>
 
-<img src="./assets/overview.svg" width="100%" alt="I map how people actually work, turn what I learn into product requirements, and test what gets built. System Analyst, Full Stack Developer at AdaptiveHub, Cagayan de Oro, Philippines. Focus: EdTech, internal tools, AI and automation." />
+<img src="./assets/overview.svg" width="100%" alt="I map how people actually work, turn what I learn into product requirements, and test what gets built. System Analyst, currently a Full Stack Developer, Cagayan de Oro, Philippines. Focus: EdTech, internal tools, AI and automation." />
 
 <img src="./assets/stack.svg" width="100%" alt="Tech stack. languages: TypeScript, Python, PHP. frontend: React, Next.js, Vite, Tailwind, Expo. backend + data: Node.js, Express, Laravel, PostgreSQL, SQLite, Drizzle. testing + tools: Playwright, Postman, pnpm, Git, Jupyter, Laragon. terminal: PowerShell, CMD, WSL." />
 
