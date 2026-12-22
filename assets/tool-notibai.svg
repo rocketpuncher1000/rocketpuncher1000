@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="180" viewBox="0 0 412 180" role="img" aria-label="NotiBai, windows, pilot. Always-on-top widget that ranks your GitHub reviews, mentions and assignments by what you have checked out."><title>NotiBai, windows, pilot. Always-on-top widget that ranks your GitHub reviews, mentions and assignments by what you have checked out.</title><style>
+.tw{animation:tw 3.2s ease-in-out infinite}
+.fl{animation:fl 6s ease-in-out infinite}
+.sh{animation:sh 7s linear infinite;opacity:0}
+.drift{animation:drift 90s linear infinite}
+.orbit{animation:orbit 11s linear infinite}
+.puff{animation:puff 1.2s linear infinite;opacity:0}
+.pop{animation:pop .7s ease-out backwards}
+.fly{animation:fly 14s linear infinite}
+.scan{animation:scan 7s ease-in-out infinite;opacity:0}
+.type{animation:type 16s steps(36,end) infinite;transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
+.phrase{animation:phrase 16s linear infinite;opacity:0}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes sh{0%{transform:translate(0,0);opacity:0}3%{opacity:.9}16%{transform:translate(-320px,136px);opacity:0}100%{opacity:0}}
+@keyframes drift{to{transform:translateX(-1280px)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes puff{0%{transform:translate(0,0);opacity:.95}100%{transform:translate(-46px,46px);opacity:0}}
+@keyframes pop{from{opacity:0}}
+@keyframes fly{from{transform:translateX(-120px)}to{transform:translateX(1400px)}}
+@keyframes scan{0%{transform:translateX(0);opacity:0}8%,62%{opacity:.5}70%,100%{transform:translateX(var(--span));opacity:0}}
+@keyframes type{0%{transform:scaleX(0)}12%,100%{transform:scaleX(1)}}
+@keyframes phrase{0%,23%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.first{opacity:1;transform:none}}
+</style><rect x="0" y="0" width="412" height="180" fill="#03060c" rx="14"/><rect x="10" y="10" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-0.0s"/><rect x="147" y="99" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-0.5s"/><rect x="284" y="28" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-1.0s"/><rect x="29" y="117" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-1.5s"/><rect x="166" y="46" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-2.0s"/><rect x="303" y="135" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-2.5s"/><rect x="48" y="64" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-3.0s"/><rect x="185" y="153" width="2" height="2" fill="#3d5a86" class="tw" style="animation-delay:-0.0s"/><rect x="1" y="1" width="410" height="178" fill="#0b1627" rx="10" stroke="#1f3a63"/><rect x="22" y="0" width="70" height="3" fill="#60a5fa"/><text x="22" y="42" font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="22" fill="#eef4fc" font-weight="700">NotiBai</text><text x="390" y="40" font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" fill="#60a5fa" text-anchor="end">↗</text><text x="22" y="65" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#60a5fa">windows</text><text x="22" y="94" font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14" fill="#9fb0c7">Always-on-top widget that ranks your GitHub reviews,</text><text x="22" y="114" font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14" fill="#9fb0c7">mentions and assignments by what you have checked</text><text x="22" y="134" font-family="'Schibsted Grotesk','Segoe UI',system-ui,-apple-system,sans-serif" font-size="14" fill="#9fb0c7">out.</text><rect x="22" y="145" width="57" height="22" fill="#10213f" rx="11"/><text x="50.5" y="160" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a4cdff" text-anchor="middle">pilot</text></svg>

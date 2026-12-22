@@ -11,23 +11,11 @@
 
 ## 🪐 profile
 
-> I map how people actually work, turn what I learn into product requirements, and test what gets built.
-
-| | |
-| :-- | :-- |
-| **name** | Christine Mosqueda (Rocket Puncher) |
-| **role** | System Analyst, currently Full Stack Developer at AdaptiveHub |
-| **based in** | Cagayan de Oro, Philippines |
-| **background** | product design, QA, and full-stack development |
-| **off the clock** | reading, technology, art, anime, science, horror lore, pop culture |
+<img src="./assets/profile.svg" width="100%" alt="Profile. ROLE: System Analyst, now Full Stack Developer at AdaptiveHub. BASED IN: Cagayan de Oro, Philippines. BACKGROUND: Product design and QA, plus full-stack development. OFF THE CLOCK: Art, anime, reading, science, horror lore, pop culture." />
 
 ## 🛰️ what i work on
 
-- **EdTech solutions**: building and maintaining learning products and the workflows around them
-- **Internal tools**: company and workforce tooling with AI and automation built in
-- **System analysis**: workflow discovery, requirements gathering, and technical specifications
-- **Quality assurance**: end-to-end validation, exploratory testing, and defect tracking
-- **AI & automation**: agentic development, RAG, and model evaluation
+<img src="./assets/work.svg" width="100%" alt="What I work on. map how people work. specify product requirements. build with agentic AI. test what gets built. EdTech: Learning products and the workflows around them. Internal tools: Company and workforce tooling with automation built in. AI &amp; automation: Agentic development, RAG, and model evaluation." />
 
 <details>
 <summary><b>tech stack</b></summary>
@@ -45,25 +33,26 @@
 
 ## 🌌 experience
 
-| when | role | focus |
-| :-- | :-- | :-- |
-| Nov 2026 – present | **Full Stack Developer**<br />AdaptiveHub | EdTech solutions and internal tools through full-stack agentic development |
-| Jul – Nov 2026 | **Product Systems Analyst** (AI Automation & Documentation)<br />AdaptiveHub | Human-in-the-loop system blueprints, technical specs, quality validation |
-| May – Jul 2026 | **Creatives and Product Support Associate**<br />AdaptiveHub | Digital product design and support, then end-to-end QA |
-| Feb – Apr 2026 | **Layout Artist & QA Intern**<br />CK Children's Publishing & Printing, Inc. | DepEd MATATAG learning resources, manual QA, defect tracking |
-| Mar 2025 – Jan 2026 | **Team Lead & QA Lead**<br />USTP, QuickEase 2.0 capstone | AI-powered literacy platform; 77.95 on the System Usability Scale |
+<img src="./assets/experience.svg" width="100%" alt="Experience. Nov 2026 – now: Full Stack Developer, AdaptiveHub. EdTech solutions and internal tools through agentic development. Jul – Nov 2026: Product Systems Analyst, AdaptiveHub. AI automation blueprints, technical specs, quality validation. May – Jul 2026: Creatives &amp; Product Support, AdaptiveHub. Digital product design and support, then end-to-end QA. Feb – Apr 2026: Layout Artist &amp; QA Intern, CK Children’s Publishing. DepEd MATATAG resources, manual QA, defect tracking. Mar 2025 – Jan 2026: Team Lead &amp; QA Lead, USTP · QuickEase 2.0. AI literacy platform, 77.95 System Usability Scale." />
 
 ## 🚀 my built tools
 
 Built for fun, mostly to solve problems I hit while developing. Free for anyone to use.
 
-| tool | what it does | links |
-| :-- | :-- | :-- |
-| **Wyzard**<br /><sub>Web · browser extension · in progress</sub> | Local-first visual studio for e-books, comics, and editorial publications. Exports to Web, EPUB 3, PDF, and CBZ. | [source](https://github.com/rocketpuncher1000/wyzard) · [download](https://github.com/rocketpuncher1000/wyzard/releases/latest) · [case study](https://rocketpuncher.vercel.app/projects/wyzard-the-reflowable-interactive-ebook-editorial-wysiwyg-designer) |
-| **NotiBai**<br /><sub>Windows · pilot</sub> | Always-on-top widget that ranks your GitHub reviews, mentions, and assignments by what you have cloned and checked out. | [website](https://rocketpuncher1000.github.io/notibai/) · [source](https://github.com/rocketpuncher1000/notibai) · [download](https://github.com/rocketpuncher1000/notibai/releases/latest) |
-| **Captix**<br /><sub>Windows · Chrome, Edge, Brave · early release</sub> | Local-first QA documentation companion that turns manual bug reports into Markdown, GitHub Issues, Notion, Google Docs, and Playwright drafts. | [website](https://rocketpuncher1000.github.io/captix-releases/) · [download](https://github.com/rocketpuncher1000/captix-releases/releases/latest) |
-| **herdr-always-open**<br /><sub>Windows · Linux · stable</sub> | After a reboot, every Herdr pane comes back running what it was running, including Claude Code and Codex conversations. | [source](https://github.com/rocketpuncher1000/herdr-always-open) · [case study](https://rocketpuncher.vercel.app/projects/herdr-always-open) |
-| **Rocket Skill**<br /><sub>Agent-agnostic</sub> | Workflow that turns a project's technical documentation into shared context for coding agents. | [source](https://github.com/rocketpuncher1000/rocket-skill) |
+<p align="center">
+  <a href="https://github.com/rocketpuncher1000/wyzard"><img src="./assets/tool-wyzard.svg" width="49%" alt="Wyzard, web · browser extension, in progress. Local-first visual studio for e-books, comics and editorial publications. Exports to Web, EPUB 3, PDF and CBZ." /></a>
+  <a href="https://rocketpuncher1000.github.io/notibai/"><img src="./assets/tool-notibai.svg" width="49%" alt="NotiBai, windows, pilot. Always-on-top widget that ranks your GitHub reviews, mentions and assignments by what you have checked out." /></a>
+</p>
+<p align="center">
+  <a href="https://rocketpuncher1000.github.io/captix-releases/"><img src="./assets/tool-captix.svg" width="49%" alt="Captix, windows · chromium, early release. Local-first QA companion that turns manual bug reports into Markdown, GitHub Issues and Playwright drafts." /></a>
+  <a href="https://github.com/rocketpuncher1000/herdr-always-open"><img src="./assets/tool-herdr.svg" width="49%" alt="herdr-always-open, windows · linux, stable. After a reboot, every Herdr pane comes back running what it was, including agent conversations." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rocketpuncher1000/rocket-skill"><img src="./assets/tool-rocket-skill.svg" width="49%" alt="Rocket Skill, agent-agnostic, skill. Turns a project's technical documentation into shared context for coding agents." /></a>
+  <a href="https://rocketpuncher.vercel.app/"><img src="./assets/tool-portfolio.svg" width="49%" alt="More in orbit, rocketpuncher.vercel.app, portfolio. Case studies, writing and an art gallery live on my portfolio." /></a>
+</p>
+
+<p align="center"><sub><a href="https://github.com/rocketpuncher1000/wyzard/releases/latest">Wyzard download</a> &nbsp;·&nbsp; <a href="https://rocketpuncher.vercel.app/projects/wyzard-the-reflowable-interactive-ebook-editorial-wysiwyg-designer">Wyzard case study</a> &nbsp;·&nbsp; <a href="https://github.com/rocketpuncher1000/notibai/releases/latest">NotiBai download</a> &nbsp;·&nbsp; <a href="https://github.com/rocketpuncher1000/captix-releases/releases/latest">Captix download</a> &nbsp;·&nbsp; <a href="https://rocketpuncher.vercel.app/projects/herdr-always-open">herdr-always-open case study</a></sub></p>
 
 <br />
 
