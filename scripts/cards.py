@@ -21,37 +21,26 @@ ICONS = {
     "chip": ["..#..#..", ".######.", "##....##", ".#.##.#.", ".#.##.#.", "##....##", ".######.", "..#..#.."],
 }
 
-PROFILE = [
-    ("ROLE", "System Analyst", "now Full Stack Developer at AdaptiveHub"),
-    ("BASED IN", "Cagayan de Oro", "Philippines"),
-    ("BACKGROUND", "Product design and QA", "plus full-stack development"),
-    ("OFF THE CLOCK", "Art, anime, reading", "science, horror lore, pop culture"),
+FLOW = ["map", "specify", "build", "test"]
+
+AREAS = [("book", "EdTech"), ("wrench", "Internal tools"), ("chip", "AI & automation")]
+
+STACK = [
+    ("languages", [("TypeScript", "#3178c6"), ("Python", "#4b8bbe"), ("PHP", "#8a8fd0")]),
+    ("frontend", [("React", "#61dafb"), ("Next.js", "#eef4fc"), ("Vite", "#8b8cff"), ("Tailwind", "#22d3ee"), ("Expo", "#9fb0c7")]),
+    ("backend + data", [("Node.js", "#5fa04e"), ("Express", "#9fb0c7"), ("Laravel", "#ff5a4e"), ("PostgreSQL", "#6b8ee8"), ("SQLite", "#4fa3d9"), ("Drizzle", "#c5f74f")]),
+    ("testing + tools", [("Playwright", "#2ead33"), ("Postman", "#ff6c37"), ("pnpm", "#f6de24"), ("Git", "#f05032"), ("Jupyter", "#f37626"), ("Laragon", "#38bdf8")]),
+    ("terminal", [("PowerShell", "#5391fe"), ("CMD", "#9fb0c7"), ("WSL", "#0078d4")]),
 ]
 
-FLOW = [("map", "how people work"), ("specify", "product requirements"), ("build", "with agentic AI"), ("test", "what gets built")]
-
-AREAS = [
-    ("book", "EdTech", "Learning products and the workflows around them"),
-    ("wrench", "Internal tools", "Company and workforce tooling with automation built in"),
-    ("chip", "AI & automation", "Agentic development, RAG, and model evaluation"),
-]
-
-EXPERIENCE = [
-    ("Nov 2026 – now", "Full Stack Developer", "AdaptiveHub", "EdTech solutions and internal tools through agentic development"),
-    ("Jul – Nov 2026", "Product Systems Analyst", "AdaptiveHub", "AI automation blueprints, technical specs, quality validation"),
-    ("May – Jul 2026", "Creatives & Product Support", "AdaptiveHub", "Digital product design and support, then end-to-end QA"),
-    ("Feb – Apr 2026", "Layout Artist & QA Intern", "CK Children’s Publishing", "DepEd MATATAG resources, manual QA, defect tracking"),
-    ("Mar 2025 – Jan 2026", "Team Lead & QA Lead", "USTP · QuickEase 2.0", "AI literacy platform, 77.95 System Usability Scale"),
-]
-
-# file name, name, platform, status, description
+# file name, name, platform, description (two lines at most)
 TOOLS = [
-    ("wyzard", "Wyzard", "web · browser extension", "in progress", "Local-first visual studio for e-books, comics and editorial publications. Exports to Web, EPUB 3, PDF and CBZ."),
-    ("notibai", "NotiBai", "windows", "pilot", "Always-on-top widget that ranks your GitHub reviews, mentions and assignments by what you have checked out."),
-    ("captix", "Captix", "windows · chromium", "early release", "Local-first QA companion that turns manual bug reports into Markdown, GitHub Issues and Playwright drafts."),
-    ("herdr", "herdr-always-open", "windows · linux", "stable", "After a reboot, every Herdr pane comes back running what it was, including agent conversations."),
-    ("rocket-skill", "Rocket Skill", "agent-agnostic", "skill", "Turns a project's technical documentation into shared context for coding agents."),
-    ("portfolio", "More in orbit", "rocketpuncher.vercel.app", "portfolio", "Case studies, writing and an art gallery live on my portfolio."),
+    ("wyzard", "Wyzard", "web · in progress", "Visual studio for e-books, comics and editorial layouts"),
+    ("notibai", "NotiBai", "windows · pilot", "Widget that ranks your GitHub reviews and mentions"),
+    ("captix", "Captix", "windows · early release", "Turns manual bug reports into docs and issues"),
+    ("herdr", "herdr-always-open", "windows, linux · stable", "Restores your Herdr panes and agents after a reboot"),
+    ("rocket-skill", "Rocket Skill", "agent skill", "Project docs as shared context for coding agents"),
+    ("portfolio", "More in orbit", "portfolio", "Case studies, writing and art at rocketpuncher.vercel.app"),
 ]
 
 
@@ -86,81 +75,57 @@ def icon(x, y, name, px=4):
     )
 
 
-def profile():
+def overview():
     body = [
-        text(28, 46, "I map how people actually work, turn what I learn into", 22, TEXT, extra=BOLD),
-        text(28, 76, "product requirements, and test what gets built.", 22, TEXT, extra=BOLD),
+        text(24, 38, "I map how people actually work, turn what I learn into product", 20, TEXT, extra=BOLD),
+        text(24, 64, "requirements, and test what gets built.", 20, TEXT, extra=BOLD),
+        text(24, 94, "System Analyst · Full Stack Developer at AdaptiveHub · Cagayan de Oro, PH", 15, ACCENT),
+        '<line x1="70" y1="134" x2="380" y2="134" stroke="#1f3a63" stroke-width="3" stroke-dasharray="6 6"/>',
+        '<style>.go{animation:go 6s linear infinite}@keyframes go{to{transform:translateX(310px)}}</style>',
+        f'<g class="go">{rect(65, 129, 10, 10, PALE)}</g>',
     ]
-    for i, (key, value, note) in enumerate(PROFILE):
-        x, y = 24 + (i % 2) * 400, 100 + (i // 2) * 100
-        body += [
-            panel(x, y, 392, 90),
-            rect(x, y + 18, 3, 54, ACCENT),
-            text(x + 20, y + 27, key, 12, ACCENT, MONO, ' letter-spacing="2"'),
-            text(x + 20, y + 53, value, 19, TEXT, extra=BOLD),
-            text(x + 20, y + 74, note, 13, MUTED),
-        ]
-    label = "Profile. " + " ".join(f"{k}: {v}, {n}." for k, v, n in PROFILE)
-    return svg(840, 312, label, "".join(body))
+    for i, step in enumerate(FLOW):
+        x = 24 + i * 106
+        body += [panel(x, 118, 92, 32, ACCENT), text(x + 46, 139, step, 15, TEXT, MONO, ' text-anchor="middle"')]
+    for i, (name, title) in enumerate(AREAS):
+        y = 16 + i * 48
+        body += [panel(626, y, 190, 40), icon(640, y + 8, name, 3), text(676, y + 26, title, 15, TEXT, extra=BOLD)]
+    label = "I map how people actually work, turn what I learn into product requirements, and test what gets built. System Analyst, Full Stack Developer at AdaptiveHub, Cagayan de Oro, Philippines. Focus: EdTech, internal tools, AI and automation."
+    return svg(840, 166, label, "".join(body))
 
 
-def work():
-    body = ['<line x1="120" y1="52" x2="720" y2="52" stroke="#1f3a63" stroke-width="3" stroke-dasharray="6 6"/>']
-    body.append('<style>.go{animation:go 6s linear infinite}@keyframes go{to{transform:translateX(600px)}}</style>')
-    body.append(f'<g class="go">{rect(114, 46, 12, 12, PALE)}</g>')
-    for i, (step, note) in enumerate(FLOW):
-        x = 120 + i * 200
-        body += [
-            f'<circle cx="{x}" cy="52" r="24" fill="{PANEL}" stroke="{ACCENT}" stroke-width="2"/>',
-            text(x, 58, str(i + 1), 17, TEXT, MONO, ' text-anchor="middle"'),
-            text(x, 101, step, 18, TEXT, extra=BOLD + ' text-anchor="middle"'),
-            text(x, 122, note, 13, MUTED, extra=' text-anchor="middle"'),
-        ]
-    for i, (name, title, note) in enumerate(AREAS):
-        x = 24 + i * 268
-        body += [panel(x, 148, 256, 142), icon(x + 20, 166, name), text(x + 20, 226, title, 18, TEXT, extra=BOLD),
-                 wrapped(x + 20, 250, note, 31, 13, leading=18)]
-    label = "What I work on. " + " ".join(f"{s} {n}." for s, n in FLOW) + " " + " ".join(f"{t}: {n}." for _, t, n in AREAS)
-    return svg(840, 312, label, "".join(body))
+def stack():
+    body = []
+    for row, (group, items) in enumerate(STACK):
+        y = 14 + row * 36
+        body.append(text(24, y + 19, group, 13, ACCENT, MONO))
+        x = 158
+        for name, color in items:
+            width = len(name) * 7.6 + 32
+            body += [panel(x, y, width, 28), rect(x + 10, y + 10, 8, 8, color), text(x + 24, y + 19, name, 13, TEXT)]
+            x += width + 8
+    label = "Tech stack. " + " ".join(f"{g}: {', '.join(n for n, _ in items)}." for g, items in STACK)
+    return svg(840, 200, label, "".join(body))
 
 
-def experience():
-    body = ['<line x1="190" y1="50" x2="190" y2="426" stroke="#1f3a63" stroke-width="3"/>']
-    for i, (when, role, place, focus) in enumerate(EXPERIENCE):
-        y = 20 + i * 94
-        body += [
-            text(166, y + 35, when, 12, PALE if i == 0 else MUTED, MONO, ' text-anchor="end"'),
-            panel(214, y, 602, 80, ACCENT if i == 0 else LINE),
-            text(234, y + 29, role, 18, TEXT, extra=BOLD),
-            text(798, y + 29, place, 13, ACCENT, extra=' text-anchor="end"'),
-            text(234, y + 58, focus, 14, MUTED),
-            rect(183, y + 23, 14, 14, ACCENT if i == 0 else "#3f6db3", ' class="tw"' if i == 0 else ""),
-        ]
-    label = "Experience. " + " ".join(f"{w}: {r}, {p}. {f}." for w, r, p, f in EXPERIENCE)
-    return svg(840, 490, label, "".join(body))
-
-
-def tool(name, platform, status, description):
-    pill = len(status) * 7.4 + 20
+def tool(name, platform, description):
     body = "".join([
-        panel(1, 1, 410, 178),
-        rect(22, 0, 70, 3, ACCENT),
-        text(22, 42, name, 22, TEXT, extra=BOLD),
-        text(390, 40, "↗", 20, ACCENT, extra=' text-anchor="end"'),
-        text(22, 65, platform, 12, ACCENT, MONO),
-        wrapped(22, 94, description, 53),
-        rect(22, 145, pill, 22, "#10213f", ' rx="11"'),
-        text(22 + pill / 2, 160, status, 12, PALE, MONO, ' text-anchor="middle"'),
+        panel(1, 1, 270, 108),
+        rect(16, 0, 46, 3, ACCENT),
+        text(16, 30, name, 18, TEXT, extra=BOLD),
+        text(256, 28, "↗", 16, ACCENT, extra=' text-anchor="end"'),
+        text(16, 50, platform, 12, ACCENT, MONO),
+        wrapped(16, 74, description, 36, 14, leading=19),
     ])
-    return svg(412, 180, f"{name}, {platform}, {status}. {description}", body)
+    return svg(272, 110, f"{name}, {platform}. {description}", body)
 
 
 def main():
     ASSETS.mkdir(exist_ok=True)
-    files = {"profile": profile(), "work": work(), "experience": experience()}
+    files = {"overview": overview(), "stack": stack()}
     files.update({f"tool-{slug}": tool(*rest) for slug, *rest in TOOLS})
-    for name, content in files.items():
-        (ASSETS / f"{name}.svg").write_text(content, encoding="utf-8", newline="\n")
+    for name, data in files.items():
+        (ASSETS / f"{name}.svg").write_text(data, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

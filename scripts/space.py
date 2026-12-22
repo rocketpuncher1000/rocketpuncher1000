@@ -183,22 +183,22 @@ def rocket(x, y, px, angle=0):
 
 def banner(user):
     live = stats(fetch_calendar(user))
-    height = 380
+    height = 320
     body = [drifting_stars(height, 80, 7, 120), drifting_stars(height, 40, 8, 60)]
     body += [shooting_star(900, 40, 1), shooting_star(1220, 90, 3.6), shooting_star(620, 20, 5.3)]
-    body += [planet(1055, 150, 74, 6), moon(1055, 150, 158), exhaust(778, 212), rocket(800, 128, 7, 40)]
+    body += [planet(1055, 122, 68, 6), moon(1055, 122, 148), exhaust(778, 180), rocket(800, 96, 7, 40)]
     body += [
-        text(72, 92, "> open for comms", 17, ACCENT, MONO),
-        text(68, 162, "Rocket Puncher", 62, TEXT, extra=' font-weight="800" letter-spacing="-1.5"'),
-        text(72, 207, "Christine Mosqueda \u00b7 System Analyst", 25, ACCENT, extra=' font-weight="700"'),
-        typed_lines(72, 244, [
+        text(72, 56, "> open for comms", 17, ACCENT, MONO),
+        text(68, 118, "Rocket Puncher", 62, TEXT, extra=' font-weight="800" letter-spacing="-1.5"'),
+        text(72, 158, "Christine Mosqueda \u00b7 System Analyst", 25, ACCENT, extra=' font-weight="700"'),
+        typed_lines(72, 194, [
             "Systems by day. Rockets after hours.",
-            "I map how people actually work.",
-            "I turn it into product requirements.",
-            "Then I test what gets built.",
+            "Building EdTech and internal tools.",
+            "Automating the repetitive parts.",
+            "Testing what gets built.",
         ], 19),
-        text(1208, 272, f"{live['total']:,} contributions this year  /  {live['streak']} day streak", 13, PALE, MONO, ' text-anchor="end"'),
-        '<line x1="72" y1="284" x2="1208" y2="284" stroke="#60a5fa" stroke-opacity=".25"/>',
+        text(1208, 224, f"{live['total']:,} contributions this year  /  {live['streak']} day streak", 13, PALE, MONO, ' text-anchor="end"'),
+        '<line x1="72" y1="238" x2="1208" y2="238" stroke="#60a5fa" stroke-opacity=".25"/>',
     ]
     accounts = [
         (72, "LINKEDIN", "in/christine-mosqueda-ba202b333"),
@@ -206,8 +206,8 @@ def banner(user):
         (772, "EMAIL", "mosqueda.christinereisa04@gmail.com"),
     ]
     for x, label, value in accounts:
-        body.append(text(x, 317, label, 13, ACCENT, MONO, ' letter-spacing="2"'))
-        body.append(text(x, 345, value, 18, TEXT, MONO))
+        body.append(text(x, 270, label, 13, ACCENT, MONO, ' letter-spacing="2"'))
+        body.append(text(x, 298, value, 18, TEXT, MONO))
     label = (
         "Rocket Puncher. Christine Mosqueda, System Analyst. LinkedIn: christine-mosqueda-ba202b333. "
         "GitHub: rocketpuncher1000. Email: mosqueda.christinereisa04@gmail.com"
@@ -254,7 +254,7 @@ def star_cell(cx, cy, level, delay):
 def contrib(user):
     calendar = fetch_calendar(user)
     weeks = calendar["weeks"]
-    height, step, top = 390, 22, 110
+    height, step, top = 310, 22, 66
     left = (WIDTH - step * len(weeks)) / 2
     names = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
     days = [d for w in weeks for d in w["contributionDays"]]
@@ -262,8 +262,7 @@ def contrib(user):
 
     live = stats(calendar)
     body = [drifting_stars(height, 90, 21, 100), shooting_star(560, 34, 3), shooting_star(1100, 20, 6)]
-    body.append(text(left, 52, "// mission log", 15, ACCENT, MONO))
-    body.append(text(left, 80, f"{calendar['totalContributions']:,} contributions charted in the last year", 24, TEXT, extra=' font-weight="700"'))
+    body.append(text(left, 42, f"{calendar['totalContributions']:,} contributions charted in the last year", 24, TEXT, extra=' font-weight="700"'))
 
     month, label_x = None, -100
     for i, week in enumerate(weeks):
@@ -284,16 +283,15 @@ def contrib(user):
 
     span = step * len(weeks)
     body.append(rect(left, top - 4, 3, 7 * step + 8, PALE, f' class="scan" style="--span:{span}px"'))
-    lane = top + 7 * step + 58
+    lane = top + 7 * step + 50
     ship = "".join(rect(-14 - n * 13, 26 - (n % 2) * 4, 9, 5, LEVELS[max(1, 4 - n // 2)], f' class="tw" style="animation-duration:.5s;animation-delay:-{n * 0.08:.2f}s"') for n in range(8))
     body.append(f'<g class="fly">{ship}{rocket(0, 0, 4, 90)}</g>')
     body[-1] = f'<g transform="translate(0 {lane - 28})">{body[-1]}</g>'
-    body.append(text(left, height - 28, f"{live['streak']} day streak  /  {live['active']} active days  /  best day: {live['best']}", 13, PALE, MONO))
-    legend_y = height - 32
+    body.append(text(left, height - 16, f"{live['streak']} day streak  /  {live['active']} active days  /  best day: {live['best']}", 13, PALE, MONO))
+    legend_y = height - 20
     body.append(text(WIDTH - left - 215, legend_y + 4, "quiet", 12, MUTED, MONO))
     body += [star_cell(WIDTH - left - 158 + n * 27, legend_y, n, 0) for n in range(5)]
     body.append(text(WIDTH - left - 30, legend_y + 4, "lit", 12, MUTED, MONO))
-    body.append(rocket(WIDTH - left - 62, 24, 4.5, 45))
     return document(height, f"{user}: {calendar['totalContributions']} contributions in the last year, drawn as stars", "".join(body))
 
 
