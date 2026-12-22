@@ -1,5 +1,5 @@
 <a href="https://rocketpuncher.vercel.app/">
-  <img src="https://raw.githubusercontent.com/rocketpuncher1000/rocketpuncher1000/output/banner.svg" width="100%" alt="Christine Mosqueda, a.k.a. Rocket Puncher, System Analyst. LinkedIn: christine-mosqueda-ba202b333. GitHub: rocketpuncher1000. Email: mosqueda.christinereisa04@gmail.com" />
+  <img src="https://raw.githubusercontent.com/rocketpuncher1000/rocketpuncher1000/output/banner.svg" width="100%" alt="Rocket Puncher. Christine Mosqueda, System Analyst. LinkedIn: christine-mosqueda-ba202b333. GitHub: rocketpuncher1000. Email: mosqueda.christinereisa04@gmail.com" />
 </a>
 
 <p align="center">

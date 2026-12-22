@@ -189,8 +189,8 @@ def banner(user):
     body += [planet(1055, 150, 74, 6), moon(1055, 150, 158), exhaust(778, 212), rocket(800, 128, 7, 40)]
     body += [
         text(72, 92, "> open for comms", 17, ACCENT, MONO),
-        text(68, 162, "Christine Mosqueda", 62, TEXT, extra=' font-weight="800" letter-spacing="-1.5"'),
-        text(72, 207, 'a.k.a. "Rocket Puncher"  /  System Analyst', 25, ACCENT, extra=' font-weight="700"'),
+        text(68, 162, "Rocket Puncher", 62, TEXT, extra=' font-weight="800" letter-spacing="-1.5"'),
+        text(72, 207, "Christine Mosqueda \u00b7 System Analyst", 25, ACCENT, extra=' font-weight="700"'),
         typed_lines(72, 244, [
             "Systems by day. Rockets after hours.",
             "I map how people actually work.",
@@ -209,7 +209,7 @@ def banner(user):
         body.append(text(x, 317, label, 13, ACCENT, MONO, ' letter-spacing="2"'))
         body.append(text(x, 345, value, 18, TEXT, MONO))
     label = (
-        "Christine Mosqueda, Rocket Puncher, System Analyst. LinkedIn: christine-mosqueda-ba202b333. "
+        "Rocket Puncher. Christine Mosqueda, System Analyst. LinkedIn: christine-mosqueda-ba202b333. "
         "GitHub: rocketpuncher1000. Email: mosqueda.christinereisa04@gmail.com"
     )
     return document(height, label, "".join(body))
